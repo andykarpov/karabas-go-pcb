@@ -247,10 +247,6 @@
           ""
         ],
         [
-          "starved_thermal|59780200|101346000|37e48c13-3330-43a7-bb16-cefd0377aa9e|a3c3b704-2c60-4dc9-99cd-c0484d670f8e|F.Cu",
-          ""
-        ],
-        [
           "starved_thermal|62180200|112846000|37e48c13-3330-43a7-bb16-cefd0377aa9e|c408fe41-f926-444e-b977-dcf19e1fd173|F.Cu",
           ""
         ],
@@ -300,6 +296,10 @@
         ],
         [
           "starved_thermal|84187000|37921000|37e48c13-3330-43a7-bb16-cefd0377aa9e|458dc25b-e393-4464-b6ad-61b87fe91483|B.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|84497000|52055500|37e48c13-3330-43a7-bb16-cefd0377aa9e|abf91777-f4cb-48da-90ca-b3af589c7f48|F.Cu",
           ""
         ],
         [
@@ -979,7 +979,7 @@
         "uuid": "3ea0d469-753b-4b31-8a3d-1341413bdcc8"
       }
     ],
-    "used_designators": "#PWR288-290,BTN5,C111-112,R96",
+    "used_designators": "#PWR89,#PWR288-290,BTN5,C111-112,R96,R99-100",
     "variants": []
   },
   "sheets": [

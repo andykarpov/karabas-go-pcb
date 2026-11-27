@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Karabas-Go")
-		(date "2026-11-26")
+		(date "2026-11-27")
 		(rev "C dev")
 	)
 	(lib_symbols
@@ -6404,6 +6404,12 @@
 		(uuid "c6a0ab51-ab1e-429d-b04d-3dbf7e2388fa")
 	)
 	(junction
+		(at 247.65 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c7cb3feb-aed0-4c79-a651-694d3a686e6e")
+	)
+	(junction
 		(at 201.93 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6748,6 +6754,16 @@
 			(type default)
 		)
 		(uuid "0bee5fb4-359f-46b3-ab5b-260d0126b5d5")
+	)
+	(wire
+		(pts
+			(xy 261.62 107.95) (xy 260.35 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed97b1d-da9d-423f-a474-a5b761997fc2")
 	)
 	(wire
 		(pts
@@ -7421,7 +7437,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 127) (xy 256.54 127)
+			(xy 242.57 127) (xy 260.35 127)
 		)
 		(stroke
 			(width 0)
@@ -7491,7 +7507,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 116.84) (xy 257.81 116.84)
+			(xy 242.57 116.84) (xy 261.62 116.84)
 		)
 		(stroke
 			(width 0)
@@ -7581,7 +7597,7 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 111.76) (xy 257.81 111.76)
+			(xy 242.57 111.76) (xy 261.62 111.76)
 		)
 		(stroke
 			(width 0)
@@ -7598,6 +7614,16 @@
 			(type default)
 		)
 		(uuid "80db580a-6a3b-4b05-aba7-02e64227324c")
+	)
+	(wire
+		(pts
+			(xy 247.65 110.49) (xy 247.65 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81eae352-2468-4f05-ab0f-3bceaaebcd8d")
 	)
 	(wire
 		(pts
@@ -7861,16 +7887,6 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 127) (xy 267.97 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a3fe0d6e-06ae-4eb7-8ab3-8403870e2dd4")
-	)
-	(wire
-		(pts
 			(xy 156.21 135.89) (xy 156.21 138.43)
 		)
 		(stroke
@@ -8058,16 +8074,6 @@
 			(type default)
 		)
 		(uuid "bddfd6e0-1a79-49a9-89bf-49e5cdbeccc8")
-	)
-	(wire
-		(pts
-			(xy 267.97 116.84) (xy 269.24 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf96aa15-05a0-4a01-9536-ca9f2ba85677")
 	)
 	(wire
 		(pts
@@ -8311,6 +8317,16 @@
 	)
 	(wire
 		(pts
+			(xy 260.35 107.95) (xy 260.35 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db905e82-e18c-4f04-a36b-d3901b46f707")
+	)
+	(wire
+		(pts
 			(xy 168.91 120.65) (xy 168.91 123.19)
 		)
 		(stroke
@@ -8551,16 +8567,6 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 111.76) (xy 269.24 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f3c8c447-40a2-4afc-84e8-99638824e003")
-	)
-	(wire
-		(pts
 			(xy 152.4 146.05) (xy 156.21 146.05)
 		)
 		(stroke
@@ -8648,6 +8654,16 @@
 			(type default)
 		)
 		(uuid "fd4de23d-9594-49f3-9f3c-76a80006a8b9")
+	)
+	(wire
+		(pts
+			(xy 260.35 110.49) (xy 247.65 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff1b0d05-4ee2-4830-befb-f6842f9581a2")
 	)
 	(wire
 		(pts
@@ -8799,7 +8815,7 @@
 	)
 	(global_label "UART_TX"
 		(shape input)
-		(at 269.24 116.84 0)
+		(at 261.62 116.84 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8809,7 +8825,7 @@
 		)
 		(uuid "51514c18-c2a3-4bdf-9f77-f5135442e77e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 280.0266 116.84 0)
+			(at 272.4066 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8823,7 +8839,7 @@
 	)
 	(global_label "UART_CTS"
 		(shape input)
-		(at 267.97 127 0)
+		(at 260.35 127 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8833,7 +8849,7 @@
 		)
 		(uuid "5339d1ac-00d3-4087-9d5d-b14808d8fc41")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 280.0266 127 0)
+			(at 272.4066 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9180,6 +9196,30 @@
 			)
 		)
 	)
+	(global_label "~{ESP_BOOT}"
+		(shape input)
+		(at 261.62 107.95 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ceeef219-6e94-4cce-8a16-ded47016b648")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.0999 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "SND_R"
 		(shape output)
 		(at 167.64 74.93 0)
@@ -9230,7 +9270,7 @@
 	)
 	(global_label "UART_RX"
 		(shape input)
-		(at 269.24 111.76 0)
+		(at 261.62 111.76 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9240,7 +9280,7 @@
 		)
 		(uuid "ffc93528-f746-44ec-b749-8f9d8d01fd97")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 280.329 111.76 0)
+			(at 272.709 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10954,86 +10994,6 @@
 			(project "karabas-go"
 				(path "/3ea0d469-753b-4b31-8a3d-1341413bdcc8/34157a6c-fe5b-4b27-a58b-efdaac9599d0"
 					(reference "C97")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:Jumper_2_Open")
-		(at 261.62 127 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2a7b32b3-c97d-4a4f-9e1e-31f0f04a9a70")
-		(property "Reference" "JP8"
-			(at 261.62 132.969 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "CTS EN"
-			(at 261.62 130.6576 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 261.62 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 261.62 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 261.62 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3535ff4e-068b-493e-9d39-f47238b9420f")
-		)
-		(pin "2"
-			(uuid "a6852e24-e2ed-4728-96e8-bd33d816918a")
-		)
-		(instances
-			(project "karabas-go"
-				(path "/3ea0d469-753b-4b31-8a3d-1341413bdcc8/34157a6c-fe5b-4b27-a58b-efdaac9599d0"
-					(reference "JP8")
 					(unit 1)
 				)
 			)
@@ -15762,86 +15722,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:Jumper_2_Open")
-		(at 262.89 116.84 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8d4fbcc6-19bb-434f-b033-09f2add746ea")
-		(property "Reference" "JP9"
-			(at 262.89 122.809 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TX EN"
-			(at 262.89 120.4976 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 262.89 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 262.89 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7bfd8fb6-58c8-49c0-95d8-f07c09a143ee")
-		)
-		(pin "2"
-			(uuid "4967a446-3ce6-408b-a8db-140bcbad884a")
-		)
-		(instances
-			(project "karabas-go"
-				(path "/3ea0d469-753b-4b31-8a3d-1341413bdcc8/34157a6c-fe5b-4b27-a58b-efdaac9599d0"
-					(reference "JP9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 66.04 160.02 0)
 		(unit 1)
@@ -18636,85 +18516,6 @@
 			(project "karabas-go"
 				(path "/3ea0d469-753b-4b31-8a3d-1341413bdcc8/34157a6c-fe5b-4b27-a58b-efdaac9599d0"
 					(reference "U24")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:Jumper_2_Open")
-		(at 262.89 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c9de5894-0912-4f2c-9d48-e6b5208738b5")
-		(property "Reference" "JP10"
-			(at 262.89 105.791 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "RX EN"
-			(at 262.89 108.1024 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 262.89 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 262.89 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 262.89 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "aed40d03-377a-4671-a7bb-c79ed5a64853")
-		)
-		(pin "2"
-			(uuid "658f6dd4-fd24-4527-973a-1467481ff035")
-		)
-		(instances
-			(project "karabas-go"
-				(path "/3ea0d469-753b-4b31-8a3d-1341413bdcc8/34157a6c-fe5b-4b27-a58b-efdaac9599d0"
-					(reference "JP10")
 					(unit 1)
 				)
 			)

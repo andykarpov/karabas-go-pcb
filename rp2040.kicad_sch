@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Karabas-Go")
-		(date "2026-11-26")
+		(date "2026-11-27")
 		(rev "C dev")
 	)
 	(lib_symbols
@@ -6810,6 +6810,12 @@
 		(uuid "1c0f3668-535b-426a-b8dd-3818ba68fac2")
 	)
 	(junction
+		(at 116.84 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2146b592-6302-4f8a-b50c-0770d7501c80")
+	)
+	(junction
 		(at 118.11 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7603,6 +7609,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 124.46) (xy 125.73 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c838b25-3bfd-4ce8-b912-0450a8ec0b5a")
+	)
+	(wire
+		(pts
 			(xy 208.28 106.68) (xy 213.36 106.68)
 		)
 		(stroke
@@ -8283,6 +8299,16 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 124.46) (xy 125.73 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5020eb66-91ba-4c52-9b04-404ae2cc10e0")
+	)
+	(wire
+		(pts
 			(xy 88.9 39.37) (xy 88.9 40.64)
 		)
 		(stroke
@@ -8340,6 +8366,16 @@
 			(type default)
 		)
 		(uuid "56705ccd-4c0e-4ec2-bcb9-9f13fe7d5a64")
+	)
+	(wire
+		(pts
+			(xy 116.84 127) (xy 125.73 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56779c71-f9fb-438e-8927-ddaabf5192ec")
 	)
 	(wire
 		(pts
@@ -9293,6 +9329,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 125.73) (xy 116.84 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a2ef46c-e958-43fb-b879-055b96c70f35")
+	)
+	(wire
+		(pts
 			(xy 36.83 29.21) (xy 36.83 31.75)
 		)
 		(stroke
@@ -9393,7 +9439,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 127) (xy 118.11 127)
+			(xy 114.3 127) (xy 116.84 127)
 		)
 		(stroke
 			(width 0)
@@ -9970,6 +10016,16 @@
 			(type default)
 		)
 		(uuid "dc3c2f06-fdb2-40f3-ad9f-d005dec87922")
+	)
+	(wire
+		(pts
+			(xy 118.11 125.73) (xy 116.84 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc703115-bc4d-46a9-a850-8c48ea66ddf3")
 	)
 	(wire
 		(pts
@@ -12025,6 +12081,30 @@
 			)
 		)
 	)
+	(global_label "ESP32_TX"
+		(shape input)
+		(at 125.73 129.54 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "85436d46-a25c-4f00-9b00-2a16de021ab0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 137.9074 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "MCU_SCK"
 		(shape input)
 		(at 115.57 114.3 0)
@@ -12302,6 +12382,30 @@
 		(uuid "9c3adfb7-4e3d-43eb-8c26-ed89281a7629")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 126.7799 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "ESP32_RX"
+		(shape input)
+		(at 125.73 127 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9d7ff556-6e72-425e-9643-deeb7c0d53f8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 138.2098 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13785,84 +13889,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 118.11 127 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "128197d4-bcd6-499b-9b5a-044b7382feac")
-		(property "Reference" "TP23"
-			(at 125.73 127 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 121.412 124.46 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 118.11 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 118.11 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b0c96ebb-d86a-4137-b526-8425c5e511d4")
-		)
-		(instances
-			(project "karabas-go"
-				(path "/3ea0d469-753b-4b31-8a3d-1341413bdcc8/aeb25ef9-b705-4fe0-b117-b7f20e33e486"
-					(reference "TP23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "VCC_1")
 		(lib_id "power:VCC")
 		(at 222.25 54.61 0)
@@ -15138,6 +15164,86 @@
 			(project "karabas-go"
 				(path "/3ea0d469-753b-4b31-8a3d-1341413bdcc8/aeb25ef9-b705-4fe0-b117-b7f20e33e486"
 					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 121.92 125.73 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "28c543ec-db6f-41b9-a44e-cc7f6b51ce0c")
+		(property "Reference" "R100"
+			(at 116.84 124.46 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 122.174 125.73 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 121.92 123.952 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 121.92 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ded1d0ad-e1fb-4edb-99df-d92b65642cf4")
+		)
+		(pin "2"
+			(uuid "751602b6-ce4b-4164-b262-3130bed538ed")
+		)
+		(instances
+			(project "karabas-go"
+				(path "/3ea0d469-753b-4b31-8a3d-1341413bdcc8/aeb25ef9-b705-4fe0-b117-b7f20e33e486"
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -21979,6 +22085,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3VP")
+		(at 128.27 124.46 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "caf5145b-cf2d-411d-a453-1287542344d0")
+		(property "Reference" "#PWR089"
+			(at 127 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3VP"
+			(at 129.032 122.428 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 128.27 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5500df99-10b5-43be-bfdf-508f8ec85ef0")
+		)
+		(instances
+			(project "karabas-go"
+				(path "/3ea0d469-753b-4b31-8a3d-1341413bdcc8/aeb25ef9-b705-4fe0-b117-b7f20e33e486"
+					(reference "#PWR089")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Timer_RTC:DS3231MZ")
 		(at 261.62 35.56 0)
 		(unit 1)
@@ -22578,6 +22762,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 121.92 129.54 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df18e500-14e7-4f8d-a745-a4aeb5a5d3ad")
+		(property "Reference" "R99"
+			(at 117.348 128.524 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 121.92 129.54 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 121.92 131.318 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 121.92 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 121.92 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9005117d-f7f0-41e6-9e11-d0d10c35d075")
+		)
+		(pin "2"
+			(uuid "d82d3559-7b99-4758-ae4b-e0e8b978bbe5")
+		)
+		(instances
+			(project "karabas-go"
+				(path "/3ea0d469-753b-4b31-8a3d-1341413bdcc8/aeb25ef9-b705-4fe0-b117-b7f20e33e486"
+					(reference "R99")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 269.24 22.86 90)
 		(mirror x)
@@ -22959,84 +23222,6 @@
 			(project "karabas-go"
 				(path "/3ea0d469-753b-4b31-8a3d-1341413bdcc8/aeb25ef9-b705-4fe0-b117-b7f20e33e486"
 					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 118.11 129.54 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ebca6abc-5323-4fed-9770-0d72e69eedf0")
-		(property "Reference" "TP22"
-			(at 125.73 129.54 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 121.412 127 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
-			(at 118.11 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 118.11 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c83d9ea4-b5d9-41eb-8802-bba93d3f1daf")
-		)
-		(instances
-			(project "karabas-go"
-				(path "/3ea0d469-753b-4b31-8a3d-1341413bdcc8/aeb25ef9-b705-4fe0-b117-b7f20e33e486"
-					(reference "TP22")
 					(unit 1)
 				)
 			)
