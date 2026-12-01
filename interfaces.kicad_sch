@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Karabas-Go")
-		(date "2026-11-27")
+		(date "2026-12-01")
 		(rev "C dev")
 	)
 	(lib_symbols
@@ -10437,10 +10437,10 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "14e55868-c08f-4c4f-b73e-17d2a0cd7403")
 		(property "Reference" "J1"

@@ -979,7 +979,7 @@
         "uuid": "3ea0d469-753b-4b31-8a3d-1341413bdcc8"
       }
     ],
-    "used_designators": "#PWR89,#PWR288-290,BTN5,C111-112,R96,R99-100",
+    "used_designators": "#PWR89,#PWR288-290,BTN5,C111-112,R96,R99-101",
     "variants": []
   },
   "sheets": [
