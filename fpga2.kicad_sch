@@ -9738,6 +9738,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 256.54 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a0884cd6-90c0-437d-b651-f033b025a588")
 		)
@@ -9805,6 +9816,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 203.2 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 203.2 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -10813,6 +10835,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 203.2 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "57b07cf4-8ae3-4da3-abcb-652207127603")
 		)
@@ -10884,6 +10917,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 256.54 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 256.54 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -11118,6 +11162,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 250.19 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 250.19 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -12124,6 +12179,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "1"
+			(at 256.54 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cc6b9361-9ee4-4b61-8925-3cbb645af08d")
 		)
@@ -12267,6 +12333,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 208.28 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "2"
 			(at 208.28 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -12657,6 +12734,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 256.54 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "HighlightPins" "1"
 			(at 256.54 91.44 0)
 			(hide yes)
 			(show_name no)

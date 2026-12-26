@@ -16525,6 +16525,17 @@
 				)
 			)
 		)
+		(property "HighlightPins" "4,5,9,17,18,27,28,29,30,31,32,34,35"
+			(at 82.55 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "12cdf458-bd98-46bb-bc38-b60a0cb35e3e")
 		)
