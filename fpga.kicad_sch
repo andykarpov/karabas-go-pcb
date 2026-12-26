@@ -3689,6 +3689,9 @@
     (property "Datasheet" "~" (at 154.94 170.18 0)
       (effects (font (size 1.27 1.27)) hide)
     )
+    (property "HighlightPins" "1" (at 154.94 175.26 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
     (pin "1" (uuid 473cbd40-c0c1-48fa-b6df-9fa8c7688ef2))
     (instances
       (project "karabas-go"
